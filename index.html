@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palak Agarwal | Portfolio 2025</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #000;
+            overflow-x: hidden;
+            background-color: #fff; 
+        }
+
+        a {
+            text-decoration: none;
+            color: #000;
+        }
+
+        /* --- NAVIGATION --- */
+        .navbar {
+            padding: 2rem 3rem;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+        }
+
+        .brand-name {
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 1.2rem;
+        }
+
+       
+        .nav-links {
+            display: flex;
+            flex-direction: row;
+            gap: 30px; 
+        }
+
+        .nav-link {
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #000 !important;
+            font-size: 0.9rem;
+            padding: 0;
+            transition: opacity 0.3s;
+        }
+
+        .nav-link:hover {
+            opacity: 0.6;
+        }
+
+        /* --- SECTIONS GENERAL --- */
+        section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 50px 0;
+            position: relative;
+        }
+
+        /* --- PAGE 1: HOME --- */
+        #home {
+            justify-content: center;
+            text-align: center;
+        }
+
+        .big-title {
+            font-size: 15vw; 
+            font-weight: 900;
+            text-align: center;
+            line-height: 0.8;
+            letter-spacing: -2px;
+            text-transform: uppercase; 
+            position: relative;
+            z-index: 2;
+        }
+
+        .echo-text {
+            color: black;
+            text-shadow: 
+                10px 10px 0px rgba(0,0,0,0.2),
+                20px 20px 0px rgba(0,0,0,0.1),
+                30px 30px 0px rgba(0,0,0,0.05);
+        }
+
+        /* --- PAGE 2: ABOUT --- */
+        .profile-img {
+            width: 100%;
+            max-width: 400px;
+            filter: grayscale(100%);
+            border-radius: 10px;
+        }
+
+        .about-text h1 {
+            font-weight: 700;
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        /* --- WORK PROJECTS --- */
+        .work-header {
+            font-size: 5rem;
+            font-weight: 900;
+            line-height: 0.9;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        /* Project 1: Wine */
+        .wine-section {
+            background-color: #f8f8f8;
+        }
+        .wine-desc {
+            border-left: 3px solid #000;
+            padding-left: 30px;
+        }
+
+        /* Project 2: Rave (Green Theme) */
+        .rave-bg {
+            background-color: #00ff00; /* Neon Green */
+            position: absolute;
+            width: 100%;
+            height: 60%;
+            top: 20%;
+            z-index: -1;
+        }
+        
+
+        /* Project 3: Soda (Coral Theme) */
+        .soda-section {
+            background-color: #ff6b6b; /* Coral Red */
+            color: white;
+            overflow: hidden; 
+        }
+        
+        .buy-badge {
+            background: white;
+            color: black;
+            padding: 15px 20px;
+            border-radius: 50%;
+            display: inline-flex; /* Use flex for centering text */
+            align-items: center;
+            justify-content: center;
+            width: 120px;
+            height: 120px;
+            transform: rotate(-10deg);
+            font-weight: bold;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            margin-top: 20px;
+            border: 2px solid black;
+            line-height: 1.2;
+            text-align: center;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .navbar { padding: 1rem; }
+            .nav-links { display: none; } /* Simplified mobile nav */
+            .work-header { font-size: 3rem; }
+            .big-title { font-size: 15vw; }
+            .wine-desc { border-left: none; padding-left: 0; margin-top: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar d-flex justify-content-between align-items-center">
+        <div class="brand-name">PALAK AGARWAL 2025</div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link">HOME</a>
+            <a href="#about" class="nav-link">ABOUT</a>
+            <a href="#work" class="nav-link">WORK</a>
+            <a href="#contact" class="nav-link">CONTACT</a>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="big-title echo-text">PORTFOLIO</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-5 text-center mb-4 mb-md-0">
+                    <img src="IMAGES/self.png" alt="Palak Agarwal" class="profile-img">
+                </div>
+                <div class="col-md-7 about-text">
+                    <h1>Hello, I'm <br> Palak Agarwal!</h1>
+                    <p>I'm an artist and designer currently pursuing a degree in Communication Design. With a passion for visual storytelling and a keen eye for design, I'm dedicated to honing my skills and pushing creative boundaries.</p>
+                    <p>I aspire to become a highly skilled designer, creating impactful work that connects with and inspires others.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5>EDUCATION</h5>
+                            <ul class="skills-list" style="font-weight: normal; font-size: 0.9rem;">
+                                <li>GD GOENKA PUBLIC SCHOOL [11-12]</li>
+                                <li>ATLAS SKILLTECH UNIVERSITY, ISDI MUMBAI [2024-2028]</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>SOFTWARE SKILLS</h5>
+                            <ul class="skills-list">
+                                <li>ADOBE PHOTOSHOP</li>
+                                <li>ADOBE ILLUSTRATOR</li>
+                                <li>ADOBE INDESIGN</li>
+                                <li>PRO CREATE</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="work">
+
+        <section class="wine-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <h2 class="work-header">LABEL<br>DESIGN</h2>
+                        <img src="IMAGES/finalwine.jpg" alt="Wine Label" class="img-fluid rounded shadow-sm">
+                    </div>
+                    <div class="col-md-6 wine-desc">
+                        <h3 style="font-family: serif; font-style: italic; color: #800000;">Vin D'Orée</h3>
+                        <p class="text-muted">"Wine Worthy of a Crown"</p>
+                        <hr>
+                        <h4>Vin D'Orée - Wine Label Design</h4>
+                        <p>This label design embodies luxury and sophistication, inspired by the Baroque art movement. Rich gold detailing, elegant typography, and a deep maroon palette evoke a sense of royal refinement timeless elegance.</p>
+                        <p>The bottle presentation lighting enhances the premium feel, positioning Vin D'Orée as "Wine Worthy of a Crown."</p>
+                        <p><strong>ALC 14.5% | PREMIUM QUALITY</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="position: relative; overflow: hidden;">
+            <div class="rave-bg"></div> 
+
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-5 mb-4 mb-md-0">
+                        <h2 class="work-header">BRAND<br>DESIGN</h2>
+                        <div class="bg-white p-4 shadow-sm">
+                            <h4>Mind Rave</h4>
+                            <p>A bold and electrifying identity for a music and rave event company. The sharp geometric logo neon green-black palette embody the raw energy, rebellion, and futuristic vibe.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-7 text-center">
+                        <img src="IMAGES/mindrave-mockup.jpg" alt="App Interface" class="img-fluid" style="border-radius: 30px; border: 8px solid #333;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="soda-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center mb-5 mb-md-0">
+                         <div style="position: relative; display: inline-block;">
+                            <div class="buy-badge">
+                                SPECIAL<br>SODA<br>BUY NOW!
+                            </div>
+                            <img src="IMAGES/MOCKUP.png" alt="Soda Can" class="img-fluid" style="max-height: 550px; transform: translateY(-20px);">
+                         </div>
+                    </div>
+                    <div class="col-md-6 text-white ps-md-5">
+                        <h2 class="work-header" style="color: white;">FONT<br>DESIGN</h2>
+                        <h4 class="mt-4">Soda Script - Font & Packaging Design</h4>
+                        <p>A playful and bubbly typeface created for soda branding. Inspired by the effervescence of fizzy drinks, the letters feature rounded, liquid-like forms that evoke freshness and fun.</p>
+                        <p>The vibrant blue and coral palette complements the energetic, youthful vibe perfect for a refreshing, modern beverage identity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div> 
+    <section id="contact">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="big-title echo-text">THANK<br>YOU</h1>
+                </div>
+            </div>
+            <div class="footer-info">
+                <p>+91 9002063335</p>
+                <p>agarwalpalak145@gmail.com</p>
+                <p style="letter-spacing: 5px;">_VOIDLOOP_</p>
+                <p class="mt-4" style="font-size: 0.8rem; color: #666;">PALAK AGARWAL 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
